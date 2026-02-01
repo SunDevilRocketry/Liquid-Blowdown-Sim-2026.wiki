@@ -8,3 +8,5 @@ input.py - input
 database.py - material properties
 
 INSERT draw.io of file structure and how work with each other
+
+$$m=\rho v A$$
