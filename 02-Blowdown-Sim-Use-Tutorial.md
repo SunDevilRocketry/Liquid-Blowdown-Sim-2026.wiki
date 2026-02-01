@@ -1,5 +1,3 @@
-Welcome to the KeraloxBlowdownSim2026 wiki!
-
 To use the sim, upload a (unknown file type maybe) .csv like the one in \blow_sim\input.csv
 
 # Setup Prior to Use
