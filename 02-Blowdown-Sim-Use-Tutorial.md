@@ -1,13 +1,5 @@
 To use the sim, upload a (unknown file type maybe) .csv like the one in \blow_sim\input.csv
 
-# Setup Prior to Use
-REQUIRED LIBRARIES:
-`pandas`
-`matplotlib`
-`seaborn`
-
-I use a conda environment and installed them using `pip`.
-
 
 # Sim Methodology
 Assumes incompressible flow
